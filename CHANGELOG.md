@@ -31,6 +31,14 @@ and lens treatments may change in any release.
   with no asset pledged; `PENDING-CHANGES.md` M106), and "Trade receivables" in the center, in Finance and
   collateralize (M107). New pictograms `credit` and `receivables`.
 
+- **Scenarios (minor): an event contract on a central bank rate decision** (owner, 25 November 2026). A treasurer hedges
+  a rate rise with fully funded units that pay one unit of cash if the central bank raises its rate: the issue (cash
+  locked, a complete set out), the trade (cash against units in one transaction, a DvP) and the payout after the
+  exchange records the outcome, beside the federal funds futures and overnight index swaps banks use today. Where it
+  stands: exchange-listed rate-decision contracts (ICE Futures U.S., Kalshi through clearing members and brokers), and
+  tokenized forms not on an Ethereum chain (Kalshi on Solana, Polymarket on Polygon PoS). A new `event` pictogram. The
+  index map's Cash moves and Asset moves circles grow from radius 175 to 190 and the Credit circle moves down 30 units,
+  so the new pill sits clear of every line; every scenario keeps its region.
 - **Interoperability (patch):** the EEZ's Ethereum mainnet stress test (single ECDSA signer) and no rollup-to-rollup
   calls yet; Puffer UniFi's roadmap (mainnet Q4 2026, synchronous composability Q2 2027), its TEE fallback to the
   seven-day dispute process and its EIP-7702 demo.

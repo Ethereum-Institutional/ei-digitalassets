@@ -34,7 +34,7 @@ map:
         label: Cash moves,
         cx: 320,
         cy: 210,
-        r: 175,
+        r: 190,
         lx: 295,
         ly: 72,
         fill: '#e3e7ea',
@@ -45,7 +45,7 @@ map:
         label: Asset moves,
         cx: 480,
         cy: 210,
-        r: 175,
+        r: 190,
         lx: 505,
         ly: 72,
         fill: '#e1e3f2',
@@ -55,10 +55,10 @@ map:
         id: credit,
         label: Credit is extended,
         cx: 400,
-        cy: 330,
+        cy: 360,
         r: 150,
         lx: 400,
-        ly: 447,
+        ly: 477,
         fill: '#e9e3ee',
         stroke: '#65547a'
       }
@@ -105,6 +105,16 @@ scenarios:
       transaction; either both legs settle or neither does.
     moves: [ cash, asset ]
     roles: [ bank, asset_manager, fmi, corporate, custodian ]
+  - title: Event contract on a central bank rate decision
+    icon: event
+    short: Event contract
+    map: { x: 400, y: 188 }
+    path: scenarios/event-contract-rate-decision
+    text: A treasurer hedges a rate rise with fully funded units that pay one unit
+      of cash if the central bank raises its rate; the trade is cash against
+      units in one transaction.
+    moves: [ cash, asset ]
+    roles: [ corporate, bank, asset_manager, fmi ]
   - title: Payments with tokenized currency
     icon: pay
     short: Payments

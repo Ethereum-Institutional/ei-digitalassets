@@ -15,6 +15,7 @@ const PAGES = [
   { dir: 'data/networks', out: 'networks' },                 // Digital Asset Networks
   { dir: 'data/scenarios', out: 'scenarios' },               // scenario index (filterable list)
   { dir: 'data/scenarios/dvp-deposit-token-tmmf', out: 'scenarios/dvp-deposit-token-tmmf' }, // first scenario
+  { dir: 'data/scenarios/event-contract-rate-decision', out: 'scenarios/event-contract-rate-decision' },
   { dir: 'data/scenarios/repo-deposit-token-bond', out: 'scenarios/repo-deposit-token-bond' },
   { dir: 'data/scenarios/agent-payments-x402', out: 'scenarios/agent-payments-x402' },
   { dir: 'data/scenarios/treasury-tmmf-sweep', out: 'scenarios/treasury-tmmf-sweep' },
@@ -306,6 +307,8 @@ const GLYPHS = {
   compliance: () => `<rect x="30" y="8" width="36" height="44" rx="4" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><rect x="40" y="4" width="16" height="8" rx="2" fill="#14130f"/><path d="M36 22L40 26L46 19M36 36L40 40L46 33" fill="none" stroke="#14130f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M51 23H60M51 37H60" stroke="#14130f" stroke-width="2" stroke-linecap="round"/>`,
   dvp: () => PART.disc(22, 28, 14) + PART.disc(74, 28, 14, true) + PART.loop() + PART.lock(48, 29),
   pvp: () => PART.disc(22, 28, 14) + PART.disc(74, 28, 14) + PART.loop() + PART.lock(48, 29),
+  // event contract (owner, 25 November 2026): cash in, a card with the two outcomes, one paid and one not
+  event: () => PART.disc(20, 28, 13) + PART.arrow(36, 28, 52, 28) + `<rect x="56" y="10" width="34" height="36" rx="5" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><path d="M62 22L66 26L72 18" fill="none" stroke="#14130f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 32L70 40M70 32L62 40" stroke="#14130f" stroke-width="2" stroke-linecap="round"/><path d="M76 22H84M76 36H84" stroke="#14130f" stroke-width="2" stroke-linecap="round"/>`,
   pay: () => PART.disc(22, 28, 14) + PART.arrow(40, 28, 68, 28) + `<rect x="72" y="16" width="20" height="24" rx="4" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/>`,
   treasury: () => PART.disc(22, 28, 14) + PART.arrow(40, 22, 58, 22) + PART.arrow(58, 34, 40, 34) + PART.disc(74, 28, 14, true),
   repo: () => PART.disc(22, 28, 14) + PART.disc(74, 28, 14, true) + PART.loop(true) + `<circle cx="48" cy="28" r="7" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><path d="M48 24V28H51" fill="none" stroke="#14130f" stroke-width="2" stroke-linecap="round"/>`,
