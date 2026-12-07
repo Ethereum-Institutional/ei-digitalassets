@@ -730,14 +730,25 @@ and decisions behind them.
   migration (the pages focus on Ethereum mainnet) and the Beam chain history, proving costs and the wood-and-steel
   analogy. Named researchers appear only in source titles; the Devcon video is cited with the date its transcript was
   read. Competitors' exposed holdings and lost-coin shares named in the talk are not repeated.
+- **December 2026 update (owner, 7 December 2026, after reviewing the Insights article on Glamsterdam and the AI
+  warnings):** the roadmap shows the Foundation's goal moving from December 2029 (Protocol, 7 September 2026) to before
+  the end of 2027 (2 December 2026, a goal, not a schedule), Hegotá cut to what accounts need for post-quantum
+  signatures (scope due 17 December 2026), and the plan-and-threat figure redrawn on those dates (the strawmap's I* and
+  J* are no longer drawn); the algorithms page carries the US joint statement and the NCSC statement of December 2026
+  as dated facts and the classical elliptic-curve claim from the 3 December All Core Devs call as unconfirmed; the
+  ledger page adds contracts that trust a signature (ecrecover, EIP-8151); the institution page adds Executive Order
+  14412. Researchers' personal advice relayed only on X (timeframes in weeks, a balance threshold) is not carried:
+  it could not be read from its source. Expect the roadmap and the figure to change again after 17 December and the
+  Foundation's January review.
 - An overview (`site.yaml`, short intro and four cards) with four static sub-pages under `data/quantum/<topic>/`
   (`algorithms`, `ledger`, `roadmap`, `institution`; nested `out` paths, the nav highlights the parent). Keep every
   sub-page to a few short paragraphs that link out (`more`) rather than explain in full. Their `sections:` hold: the two algorithms (Shor breaks elliptic-curve signatures and
   pairings; Grover only halves hash security, so hashes are weakened, not broken), where it bites a ledger (exposed
   account keys after a first spend; validator BLS keys; KZG commitments and pairing-based SNARKs; what is not at risk
   on a public ledger), and the Ethereum roadmap (now: hashes, STARK rollups, account abstraction via ERC-4337 and
-  EIP-7702 lets an account run a post-quantum scheme today; next: EIP-8141 signature agility, EIP-7932, EIP-7864
-  binary tree, Lean Ethereum with leanXMSS and leanVM aggregation, core infrastructure targeted for about 2029).
+  EIP-7702 lets an account run a post-quantum scheme today; next: Hegotá cut to post-quantum accounts with frame
+  transactions (EIP-8141), EIP-7864 binary tree, Lean Ethereum with leanXMSS and leanVM aggregation; the Foundation's
+  goal is a post-quantum Ethereum before the end of 2027).
   Source of record is ethereum.org's quantum-resistance page (dated on the page); say dates are community targets.
   A fourth section, "Where your digital asset team fits", frames the institution-wide programme (the team already
   knows novel cryptography and key management; inventory first; prioritize by exposure clock; post-quantum

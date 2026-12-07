@@ -22,7 +22,7 @@ cards:
 - path: quantum/ledger
   icon: key
   title: Where it bites a ledger
-  text: Your keys and seed phrases, the validators’ keys, data commitments and proofs; the emergency plan; what is not at risk on a ledger, and what is at risk everywhere else.
+  text: Your keys and seed phrases, the contracts that trust them, the validators’ keys, data commitments and proofs; the emergency plan; what is not at risk on a ledger, and what is at risk everywhere else.
 - path: quantum/roadmap
   icon: milestones
   title: The Ethereum roadmap

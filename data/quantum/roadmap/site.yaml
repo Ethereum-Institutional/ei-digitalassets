@@ -18,15 +18,24 @@ sections:
 - title: The Ethereum roadmap
   items:
   - title: 'The plan beside the threat'
-    text: 'Targets and estimates, not commitments: the Ethereum Foundation’s upgrade targets, its researchers’ estimate of a capable quantum computer, and the UK NCSC’s migration deadlines on one timeline. The post-quantum work has moved earlier since June.'
+    text: 'Targets and estimates, not commitments: Ethereum’s upgrade dates and the Foundation’s post-quantum goal, its researchers’ estimate of a capable quantum computer, and the UK NCSC’s migration deadlines on one timeline. In three months the Foundation’s post-quantum goal moved from December 2029 to the end of 2027.'
     figure:
       svg: plan-threat
-      alt: 'A timeline from 2026 to 2035 in three rows. Ethereum upgrade targets: Glamsterdam in early 2027, Hegotá in late 2027, I* around mid 2028 for post-quantum transactions and proofs, and J* in 2028 to 2029 for a hash-based base layer. A capable quantum computer, by the researchers’ estimate: 2029 at the earliest and 2032 expected. UK NCSC migration deadlines: discovery and a plan by 2028, priority systems by 2031, complete by 2035.'
-      caption: 'Sources: Ethereum Foundation strawmap (2 November 2026); Devcon India Q&A (November 2026); NCSC migration timelines (2025).'
+      alt: 'A timeline from 2026 to 2035 in three rows. Ethereum upgrades and goals: Glamsterdam on mainnet in January 2027 (penciled in), Hegotá discussed for March to June 2027, the Ethereum Foundation’s goal of a post-quantum Ethereum by the end of 2027, and its earlier commitment of December 2029. A capable quantum computer, by the researchers’ estimate: 2029 at the earliest and 2032 expected. UK NCSC migration deadlines: discovery and a plan by 2028, priority systems by 2031, complete by 2035.'
+      caption: 'Goals and targets, not commitments. Sources: All Core Devs call #250 (3 December 2026); Ethereum Foundation (7 September and 2 December 2026); Devcon India Q&A (November 2026); NCSC migration timelines (2025).'
     sources:
-    - title: 'Ethereum Foundation, strawmap (drawing updated 2 November 2026; work-in-progress rough consensus, not authoritative): Glamsterdam and Hegotá (2027); leanVM proofs and leanSPHINCS transactions in I* (2028); leanXMSS attestations and leanDA sampling, a hash-based post-quantum L1, in J* (2028–29)'
-      url: https://docs.google.com/drawings/d/1GkcGfQv9kxgrYQMyu0BYGcZya0gIDG_wQ7GsFJEsdzY/edit?usp=sharing
-      checked: '2026-11-14'
+    - title: 'Forkcast, All Core Devs Execution call #250 summary (3 December 2026): Glamsterdam on mainnet penciled for 26 January 2027 if Hoodi forks cleanly on 15 December; FOCIL withdrawn by its champions as the Hegotá headliner, all six execution clients agreeing; timing split between the end of Q1 and May or June 2027; final Hegotá scope sought in two weeks; EIP-8151 debated, no decision; leanSPHINCS parameters mostly frozen'
+      url: https://github.com/ethereum/forkcast/blob/main/public/artifacts/acde/2026-12-03_250/notes.json
+      checked: '2026-12-07'
+    - title: 'Ethereum Foundation Protocol, Glamsterdam Hoodi Testnet Reschedule (1 December 2026): Hoodi at epoch 143,616, 15 December 2026, 19:12:24 UTC; Sepolia upgraded 6 October 2026; mainnet date not yet decided'
+      url: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
+      checked: '2026-12-07'
+    - title: 'Ethereum Foundation Protocol, Current and Emerging Priorities (7 September 2026): post-quantum across the execution, consensus and data layers by December 2029, non-negotiable until a January 2027 reassessment with outside experts; FOCIL and frame transactions (EIP-8141) as the Hegotá headliners'
+      url: https://blog.ethereum.org/2026/09/07/protocol-priorities
+      checked: '2026-12-07'
+    - title: 'ETH Daily, Ethereum Foundation Targets Post-Quantum Security By 2027 (2 December 2026; secondary, reporting the Foundation’s post on X): full weight behind a post-quantum Ethereum before the end of 2027, a goal brought forward from 2029'
+      url: https://ethdaily.io/ethereum-foundation-targets-post-quantum-security-by-2027
+      checked: '2026-12-07'
     - title: NCSC, Timelines for migration to post-quantum cryptography (2025)
       url: https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
       checked: '2026-11-20'
@@ -44,8 +53,8 @@ sections:
       title: The Ethereum Foundation’s post-quantum portal
       url: https://pq.ethereum.org/
   - title: Coming next
-    text: 'Signature agility by protocol rule (EIP-8141, scheduled for the Hegotá upgrade, and EIP-7932), a hash-based state tree (EIP-7864), and Lean Ethereum: leanXMSS, a hash-based signature scheme for validators in place of BLS, aggregated with SNARK proofs in a minimal zero-knowledge virtual machine (leanVM), with core infrastructure targeted for about 2029.'
-    detail: 'For accounts, a lean adaptation of the NIST hash-based standard SPHINCS+ (SLH-DSA) is being finalized, built for hardware wallets, multi-party signing and aggregation; an EVM-optimized variant that needs no protocol change was proposed in June 2026. The L1 is choosing hash-based schemes over the lattice-based NIST standards (ML-DSA) because a scheme meant to last decades should rest on the fewest assumptions, and researchers put a significant chance on lattices being attacked in the coming years; the lattice standards remain an option for faster movers. The Foundation’s Post-Quantum team (formed January 2026) describes the path as three phases, readiness and infrastructure, gradual opt-in adoption, then protocol-level consolidation, with no flag day: protocol upgrades could be complete by 2029 and the execution-layer migration takes years beyond; its primer for governments (July 2026) presents this as hardening critical infrastructure before the threat materializes, through the open upgrade process.'
+    text: 'Hegotá, the upgrade after Glamsterdam, is being cut to what accounts need for post-quantum signatures: frame transactions (EIP-8141), which let an account verify a scheme other than ECDSA, and a way to retire an account’s old key; its scope is due on 17 December 2026. Beyond it: a hash-based state tree (EIP-7864) and Lean Ethereum, with leanXMSS signatures for validators in place of BLS, aggregated in a minimal zero-knowledge virtual machine (leanVM).'
+    detail: 'Developers are also weighing a restriction on ecrecover for accounts that have moved to new keys (EIP-8151, Draft), with no decision on 3 December 2026. For accounts, a lean adaptation of the NIST hash-based standard SPHINCS+ (SLH-DSA) is being finalized, its parameters mostly frozen by early December 2026, built for hardware wallets, multi-party signing and aggregation; an EVM-optimized variant that needs no protocol change was proposed in June 2026. The L1 is choosing hash-based schemes over the lattice-based NIST standards (ML-DSA) because a scheme meant to last decades should rest on the fewest assumptions, and researchers put a significant chance on lattices being attacked in the coming years; the lattice standards remain an option for faster movers. The Foundation’s Post-Quantum team (formed January 2026) describes the path as three phases, readiness and infrastructure, gradual opt-in adoption, then protocol-level consolidation, with no flag day: its portal (June 2026) said protocol upgrades could be complete by 2029, a date the Foundation has since brought forward, and the execution-layer migration takes years beyond; its primer for governments (July 2026) presents this as hardening critical infrastructure before the threat materializes, through the open upgrade process.'
     more:
       title: The Lean Ethereum roadmap
       url: https://ethereum.org/en/roadmap/security/quantum-resistance/
@@ -71,9 +80,15 @@ sections:
       title: 'Devcon India, post-quantum Q&A with Ethereum Foundation researcher Justin Drake (November 2026; video, transcript read 6 November 2026): earliest 2029 and expected 2032, three years earlier than two years before; coordination the bottleneck, one upgrade about every ten months, 2028 at the earliest on the current cadence; a lean adaptation of SPHINCS+ for accounts, hash-based over lattices for the L1; proof of seed; custodians in bunker mode; the post-AI threat'
       url: https://www.youtube.com/watch?v=L_Qon4NykLw
       checked: '2026-11-06'
-    - title: EIP-7932, Secondary signature algorithms (Draft)
-      url: https://eips.ethereum.org/EIPS/eip-7932
-      checked: 2026-10-25
+    - title: 'EIP-8141, Frame Transaction (Draft): a transaction type whose validation, execution and gas payment are separate frames, so an account can verify a signature scheme other than ECDSA'
+      url: https://eips.ethereum.org/EIPS/eip-8141
+      checked: '2026-12-07'
+    - title: 'Forkcast, All Core Devs Execution call #250 summary (3 December 2026): Glamsterdam on mainnet penciled for 26 January 2027 if Hoodi forks cleanly on 15 December; FOCIL withdrawn by its champions as the Hegotá headliner, all six execution clients agreeing; timing split between the end of Q1 and May or June 2027; final Hegotá scope sought in two weeks; EIP-8151 debated, no decision; leanSPHINCS parameters mostly frozen'
+      url: https://github.com/ethereum/forkcast/blob/main/public/artifacts/acde/2026-12-03_250/notes.json
+      checked: '2026-12-07'
+    - title: 'EIP-8151, Account Code Restricted ecRecover (Draft): ecrecover returns nothing for an account whose code is neither empty nor an EIP-7702 delegation; a successful recovery costs 3,100 gas more cold and 200 more warm, so a call forwarding exactly 3,000 gas fails when the signature is valid'
+      url: https://eips.ethereum.org/EIPS/eip-8151
+      checked: '2026-12-07'
     - title: EIP-7864, Ethereum state using a unified binary tree (Draft)
       url: https://eips.ethereum.org/EIPS/eip-7864
       checked: 2026-10-25
@@ -82,7 +97,7 @@ sections:
       checked: 2026-11-14
   - title: The threat estimate, and the cadence
     text: 'The community’s own estimate of the threat moved forward in 2026. ethereum.org puts a capable machine around the end of the decade at the earliest, citing research that about 1,200 logical qubits would break a 256-bit elliptic-curve key, and notes that NIST expects to deprecate ECDSA by 2030 and disallow it by 2035; the Ethereum Foundation’s post-quantum team wrote in mid 2026 that most roadmaps place it in the early to mid 2030s and that it is not imminent; and at Devcon in November 2026 its researchers gave 2029 as the earliest and 2032 as the expected date, three years earlier than their estimate of two years before. Securities regulators now record a similar range: IOSCO’s November 2026 report cites conservative industry estimates of 2030 to 2035, and notes that some industry participants urged preparing for capability within five years, possibly sooner with AI.'
-    detail: 'One of them had already put the odds at 10% by 2030 and 50% by 2032, in June, after Google’s March result. On the protocol side the bottleneck is now coordination rather than technology: upgrades ship about every ten months, so the earliest protocol-level migration on the current cadence is 2028, sooner if client teams make it the priority. The plan is moving earlier. In June the Foundation’s portal placed post-quantum validator attestations in L*; its strawmap, updated on 2 November 2026, places post-quantum key registrations in Hegotá (2027), post-quantum transactions and proofs in I* (2028), and post-quantum attestations and data sampling, completing a hash-based L1, in J* (2028–29). On 12 November the All Core Devs consensus call discussed how urgent the threat is and the realistic options to accelerate, and many developers favored reprioritizing the roadmap toward post-quantum work; no decision has been recorded. Every date here is a target or an estimate, not a commitment.'
+    detail: 'One of them had already put the odds at 10% by 2030 and 50% by 2032, in June, after Google’s March result. On the protocol side the bottleneck is now coordination rather than technology: upgrades ship about every ten months, so on that cadence the earliest protocol-level migration was 2028; client teams are now cutting scope to go faster. The plan has since moved earlier, three times in three months. In September the Foundation’s Protocol team committed to a post-quantum Ethereum across execution, consensus and data by December 2029, to be reassessed with outside experts in January 2027; in November one of its researchers proposed December 2028, and Ethlabs proposed 2027 and withdrew its faster-slots proposal from Hegotá to free engineers; on 2 December the Foundation said it would put its full weight behind a post-quantum Ethereum before the end of 2027, a goal rather than an agreed schedule. On the 3 December All Core Devs call the champions of FOCIL (fork-choice enforced inclusion lists) withdrew it as Hegotá’s headline, all six execution clients agreed, and the call split between an accounts-only upgrade as early as March or April 2027 and May or June; the final scope is sought on 17 December. Every date here is a target or an estimate, not a commitment, and the January review may move them again.'
     more:
       title: The Ethereum Foundation’s post-quantum portal
       url: https://pq.ethereum.org/
@@ -105,5 +120,20 @@ sections:
     - title: 'Christine D. Kim, From Devcon to DEFCON (13 November 2026; secondary summary of the call): most developers placed post-quantum urgency between levels 2 and 3, and many felt the roadmap should be reprioritized toward post-quantum code changes'
       url: https://christinedkim.substack.com/p/acdc-191
       checked: 2026-11-14
+    - title: 'Ethereum Foundation Protocol, Current and Emerging Priorities (7 September 2026): post-quantum across the execution, consensus and data layers by December 2029, non-negotiable until a January 2027 reassessment with outside experts; FOCIL and frame transactions (EIP-8141) as the Hegotá headliners'
+      url: https://blog.ethereum.org/2026/09/07/protocol-priorities
+      checked: '2026-12-07'
+    - title: 'Ethereum Foundation, PQAI #0: Preparing Ethereum for a post-quantum, post-AI world (23 November 2026): hardening the protocol is now the highest priority; December 2028 proposed as a target by one of its researchers, with 2029 still the internal deadline and a timeline review in January; Ethlabs withdrew its quick slots proposal from Hegotá'
+      url: https://blog.ethereum.org/2026/11/23/pqai-0
+      checked: '2026-12-07'
+    - title: 'Ethlabs, An Ethlabs view on post-quantum and post-AI timelines: pqai27 (Ethereum Magicians, 11 November 2026): post-quantum and plausibly post-AI in 2027; quick slots withdrawn from Hegotá; frame transactions on the critical path'
+      url: https://ethereum-magicians.org/t/an-ethlabs-view-on-post-quantum-and-post-ai-timelines-pqai27/30351
+      checked: '2026-12-07'
+    - title: 'ETH Daily, Ethereum Foundation Targets Post-Quantum Security By 2027 (2 December 2026; secondary, reporting the Foundation’s post on X): full weight behind a post-quantum Ethereum before the end of 2027, a goal brought forward from 2029'
+      url: https://ethdaily.io/ethereum-foundation-targets-post-quantum-security-by-2027
+      checked: '2026-12-07'
+    - title: 'Forkcast, All Core Devs Execution call #250 summary (3 December 2026): Glamsterdam on mainnet penciled for 26 January 2027 if Hoodi forks cleanly on 15 December; FOCIL withdrawn by its champions as the Hegotá headliner, all six execution clients agreeing; timing split between the end of Q1 and May or June 2027; final Hegotá scope sought in two weeks; EIP-8151 debated, no decision; leanSPHINCS parameters mostly frozen'
+      url: https://github.com/ethereum/forkcast/blob/main/public/artifacts/acde/2026-12-03_250/notes.json
+      checked: '2026-12-07'
   - title: What to do now
-    text: Keep long-lived holdings on addresses that have never spent, move funds to a fresh address after every spend where keys are already exposed, prefer smart accounts whose signature scheme can be rotated, and ask every proof system and bridge you rely on whether it rests on pairings or on hashes.
+    text: Keep long-lived holdings on addresses that have never spent, move funds to a fresh address after every spend where keys are already exposed, prefer smart accounts whose signature scheme can be rotated, ask every proof system and bridge you rely on whether it rests on pairings or on hashes, and list the contracts that trust an elliptic-curve signature (permits, signed orders, oracle feeds).

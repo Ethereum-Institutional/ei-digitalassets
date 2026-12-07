@@ -13,7 +13,7 @@ slug: quantum-ledger
 heading:
   text: Where it bites a ledger
   italic: ledger
-intro: Four places, in the order a risk committee would rank them, the emergency plan and what it does not cover, what a ledger does about coins nobody can move, and what is not at risk on a public ledger but is at risk everywhere else.
+intro: Where the exposure sits, in the order a risk committee would rank it, the emergency plan and what it does not cover, what a ledger does about coins nobody can move, and what is not at risk on a public ledger but is at risk everywhere else.
 sections:
 - title: Where it bites a ledger
   items:
@@ -38,6 +38,16 @@ sections:
       title: 'Devcon India, post-quantum Q&A with Ethereum Foundation researcher Justin Drake (November 2026; video, transcript read 6 November 2026): earliest 2029 and expected 2032, three years earlier than two years before; coordination the bottleneck, one upgrade about every ten months, 2028 at the earliest on the current cadence; a lean adaptation of SPHINCS+ for accounts, hash-based over lattices for the L1; proof of seed; custodians in bunker mode; the post-AI threat'
       url: https://www.youtube.com/watch?v=L_Qon4NykLw
       checked: '2026-11-06'
+  - title: Contracts that trust a signature
+    text: 'Moving an account to a post-quantum scheme does not move the contracts that check its signatures. Token permits, signed orders, allowlists and oracle feeds verify elliptic-curve signatures through the ecrecover precompile, and any signature it checks, on chain or off, gives up the signer’s public key; such contracts stay classical until each is changed.'
+    detail: 'Developers are weighing a rule for Hegotá (EIP-8151, Draft) under which ecrecover stops recognizing an account that has moved to new keys, so an old key could no longer act in its name. Its critics warn that it could lock funds in contracts that rely on ecrecover, and it raises the precompile’s cost when a signature is valid, so a call that forwards exactly 3,000 gas would fail; no decision had been taken on 3 December 2026. Ask which of your contracts and counterparties rely on ecrecover.'
+    sources:
+    - title: 'EIP-8151, Account Code Restricted ecRecover (Draft): ecrecover returns nothing for an account whose code is neither empty nor an EIP-7702 delegation; a successful recovery costs 3,100 gas more cold and 200 more warm, so a call forwarding exactly 3,000 gas fails when the signature is valid'
+      url: https://eips.ethereum.org/EIPS/eip-8151
+      checked: '2026-12-07'
+    - title: 'Forkcast, All Core Devs Execution call #250 summary (3 December 2026): Glamsterdam on mainnet penciled for 26 January 2027 if Hoodi forks cleanly on 15 December; FOCIL withdrawn by its champions as the Hegotá headliner, all six execution clients agreeing; timing split between the end of Q1 and May or June 2027; final Hegotá scope sought in two weeks; EIP-8151 debated, no decision; leanSPHINCS parameters mostly frozen'
+      url: https://github.com/ethereum/forkcast/blob/main/public/artifacts/acde/2026-12-03_250/notes.json
+      checked: '2026-12-07'
   - title: Seed phrases survive; wallets and addresses change
     text: 'A seed phrase produces keys by hashing, so the seed itself is not exposed by anything a quantum computer can do; the same seed can derive post-quantum addresses once wallets support them, and the migration is a new address from an old seed, not a new secret.'
     detail: 'That is also the basis of the emergency plan: if a capable machine arrived before the migration, a hard fork could freeze elliptic-curve signatures and let holders move funds by proving, in zero knowledge, that they know the seed their address was derived from. It covers most accounts and not all: custody built on multi-party computation has no seed phrase, so a custodian needs signature agility of its own before the emergency, and the exposure practice above in the meantime.'

@@ -7,6 +7,11 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Quantum (minor):** brought up to 7 December 2026. The roadmap shows the Ethereum Foundation's post-quantum goal
+  moving from December 2029 to before the end of 2027, Hegotá being cut to what accounts need for post-quantum
+  signatures (scope due 17 December 2026), and a redrawn plan-and-threat figure; the AI cryptanalysis section carries
+  the US joint statement and the NCSC statement of December 2026; the ledger page adds contracts that trust a
+  signature (ecrecover); the institution page adds Executive Order 14412.
 - **Networks (patch):** the studio theme, with an Architecture menu above the map and a guided tour of
   permissioned and permissionless consensus, the three permissionless bands and the Public, Consortium and Private
   circles. The Consortium and Canton texts say that a consortium which opens its ledger for reading stays a
