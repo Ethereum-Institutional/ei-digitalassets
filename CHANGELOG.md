@@ -7,6 +7,14 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Privacy (minor):** Orion is added as the first design that hides only the logic. It seals a vault's target
+  allocation and per-asset holdings and leaves the token, its depositors and every deposit public, with a proof of each
+  epoch verified on chain. It sits in Private execution, outside the overlaps, where the map's note said no design
+  hides only the logic; the note is removed and the Private execution definition now says logic can be hidden
+  together with the parties and amounts or on its own. The badge states what stays public and that the protection
+  is quantitative, not absolute. Facts not found in a public source are left unmarked. Refs
+  Ethereum-Institutional/ei-digitalassets#N (map change).
+
 - **Networks (patch):** the studio theme, with an Architecture menu above the map and a guided tour of
   permissioned and permissionless consensus, the three permissionless bands and the Public, Consortium and Private
   circles. The Consortium and Canton texts say that a consortium which opens its ledger for reading stays a
