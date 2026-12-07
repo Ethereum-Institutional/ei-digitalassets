@@ -953,6 +953,7 @@ badges:
   eth: true
   status: mainnet
   status_note: 'Encrypted vaults are live on Ethereum mainnet since 2026-09-12; Sepolia deployment live since 2026-03-24.'
+  since: '2026-09-12'
   facts:
     verify: { in: ['yes'], note: 'The Liquidity Orchestrator verifies an SP1 zkVM proof of the epoch’s state transition before any trade executes, so the chain checks that the hidden allocation was applied correctly without seeing it.', sources: [{ title: 'Orion docs, developer introduction (order generation in a zkVM; proof verified on chain)', url: 'https://docs.orionfinance.ai/developer/intro', checked: '2026-12-07' }, { title: 'Orion docs, protocol invariants (enforced at prove time and monitored on chain)', url: 'https://docs.orionfinance.ai/developer/security/protocol-invariants', checked: '2026-12-07' }] }
     pet: { part: [stark], note: 'The sealing is public-key encryption (HPKE, RFC 9180): the strategist’s intent and the holdings are ciphertexts, decrypted only inside the SP1 zkVM guest. The STARK-based proof shows the epoch followed the rules; it is not what hides the weights.', sources: [{ title: 'Orion docs, Privacy and confidential execution (HPKE-sealed intent and portfolio)', url: 'https://docs.orionfinance.ai/manager/advanced/privacy-and-confidential-execution', checked: '2026-12-07' }] }
