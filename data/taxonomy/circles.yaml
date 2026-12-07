@@ -458,7 +458,11 @@ circles:
   lines2:
   - futures · options
   - swaps
-  desc: 'Contracts whose value derives from an underlying asset: futures, forwards, options and swaps. Legally they are financial instruments whatever the underlying, including Bitcoin or Ether, and that includes crypto-native perpetual futures (“perps”: futures with no expiry, kept near spot by a funding rate). Only derivatives issued or recorded as tokens (on-chain options, tokenized positions) are digital assets: perps are almost always positions on an exchange, not tokens, and where perp exposure is tokenized it is through vault or liquidity tokens. Synthetic dollars such as USDe are backed by short perp positions.'
+  - event contracts
+  desc: 'Contracts whose value derives from an underlying asset: futures, forwards, options and swaps. Legally they are financial instruments whatever the underlying, including Bitcoin or Ether, and that includes crypto-native perpetual futures (“perps”: futures with no expiry, kept near spot by a funding rate). Only derivatives issued or recorded as tokens (on-chain options, tokenized positions) are digital assets: perps are almost always positions on an exchange, not tokens, and where perp exposure is tokenized it is through vault or liquidity tokens. Synthetic dollars such as USDe are backed by short perp positions. Event contracts are derivatives too: they pay a fixed amount if a defined event happens, such as a central bank rate decision, and nothing if it does not. Where they end and wagers begin differs by jurisdiction.'
+  sources:
+  - { title: 'ICE Futures U.S., FOMC Rate Decision, Unchanged Future, contract specifications (pays $1.00 if the FOMC holds, $0.00 otherwise)', url: 'https://www.ice.com/api/productguide/spec/83049827/pdf', checked: '2026-11-25' }
+  - { title: 'CFTC, Interim Final Rule excluding casino-style gambling products from the swap definition (9 October 2026)', url: 'https://www.cftc.gov/PressRoom/PressReleases/9309-26', checked: '2026-11-25' }
 - id: trk
   label:
   - ''

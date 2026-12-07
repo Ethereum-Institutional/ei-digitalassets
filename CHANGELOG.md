@@ -39,6 +39,11 @@ and lens treatments may change in any release.
   tokenized forms not on an Ethereum chain (Kalshi on Solana, Polymarket on Polygon PoS). A new `event` pictogram. The
   index map's Cash moves and Asset moves circles grow from radius 175 to 190 and the Credit circle moves down 30 units,
   so the new pill sits clear of every line; every scenario keeps its region.
+- **Taxonomy (patch): event contracts named in Derivatives** (owner, 25 November 2026). The Derivatives circle gains the
+  sub-line "event contracts" and two sentences: event contracts pay a fixed amount if a defined event happens and nothing
+  if it does not, and where they end and wagers begin differs by jurisdiction; sourced to ICE Futures U.S.'s
+  rate-decision contract specification and the CFTC's interim final rule on casino-style gambling. No lens changes (the
+  CFTC's broader rules are proposals). Treated as a wording addition, without a public issue (owner, 25 November 2026).
 - **Interoperability (patch):** the EEZ's Ethereum mainnet stress test (single ECDSA signer) and no rollup-to-rollup
   calls yet; Puffer UniFi's roadmap (mainnet Q4 2026, synchronous composability Q2 2027), its TEE fallback to the
   seven-day dispute process and its EIP-7702 demo.
