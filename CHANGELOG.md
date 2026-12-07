@@ -54,6 +54,14 @@ and lens treatments may change in any release.
 - **Interoperability (patch):** the EEZ reads "partly" for both legs together (inclusion through a block builder's
   bundle or the composer; consumption not guaranteed); Puffer UniFi's reliance on validators opting in, not yet built.
 
+- **Privacy (patch): scope widened** (owner, 25 November 2026). A design is in scope if it runs the EVM, if Ethereum
+  mainnet verifies its state, or if Ethereum mainnet verifies a proof that bounds its bridge to it, so Miden (non-EVM,
+  bridged through Agglayer) is in. Documented in `CLAUDE.md`, the Privacy README and `held.yaml`.
+- **Privacy (minor): Miden** (7 December 2026), at the center: private accounts and notes proven on the device with
+  STARKs, only commitments on chain; an invite-only partner mainnet since 26 October 2026, to be reset before a public
+  mainnet. Ethereum mainnet verifies Agglayer's pessimistic proof for its bridge (rollup 30), not its transactions, and
+  the notes say so. The legend now reads "Live on an EVM ledger, a Layer 2 that settles on Ethereum mainnet, or a chain
+  bridged to it by a proof Ethereum mainnet verifies".
 - **Interoperability (minor): a new page** (D59) and a new page kind, `grid`. How an asset, a payment or a message on
   one ledger becomes usable on another: a grid of who a route relies on (the issuer or an operator; an outside
   committee; each ledger checks for itself) against whether both legs settle together, with fifteen routes from their

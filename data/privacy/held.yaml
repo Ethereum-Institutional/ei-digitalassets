@@ -6,8 +6,8 @@
 # RPC offline since June 2026, no rollups posted since October 2025) and Intmax (withdrawals and block posting
 # paused since February 2026; not EVM) are not available today. Reviewed from the PSE benchmark on 27 October 2026
 # and held: Scroll Cloak (hosted devnets removed 11 February 2026, endpoints down; no production deployment) and Payy
-# (Ethereum mainnet rollup drained and halted 24 September 2026; testnet unreachable). Miden is excluded, not held: a
-# non-EVM chain whose state Ethereum mainnet does not verify (owner, 27 October 2026). To restore one, move its entry back into
+# (Ethereum mainnet rollup drained and halted 24 September 2026; testnet unreachable). Miden, excluded on 27 October 2026,
+# is in scope since the rule was widened on 25 November 2026 (PENDING-CHANGES M109). To restore one, move its entry back into
 # badges.yaml with an x, y inside its circle. The old lens entries at the end predate the Focus on sidebar.
 - id: zether
   name: Anonymous Zether

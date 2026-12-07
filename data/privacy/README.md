@@ -15,7 +15,8 @@ site.yaml      intro, legend, the facets (filters, and `filter: false` informati
 ```
 
 **Scope** (owner, 26 October 2026, to review later): designs that run the EVM or settle on Ethereum mainnet, meaning
-Ethereum mainnet verifies their state (a chain only bridged to it, such as Miden, is out; owner, 27 October 2026). Live
+Ethereum mainnet verifies their state or a proof that bounds their bridge to it (owner, 25 November 2026, widened from
+the rule of 27 October 2026 so that Miden, bridged through Agglayer, is in). Live
 designs are solid pills; designs only on a public testnet (`status: testnet`) are hollow.
 
 **Place a design** by what it hides from the public by default, not by what it can be configured to hide: the

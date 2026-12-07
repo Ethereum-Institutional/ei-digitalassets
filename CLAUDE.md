@@ -538,15 +538,18 @@ and decisions behind them.
   design flawed.
 - **Scope (owner, 26 October 2026; to review later):** designs that run the EVM or settle on Ethereum mainnet (so
   Aztec, an Ethereum Layer 2 with its own virtual machine, is in, read as "Its own non-EVM rollup or chain" under Where it runs; there is no separate EVM facet).
-  Settling on Ethereum mainnet means Ethereum mainnet verifies the design's state; a non-EVM chain only bridged to it
-  (Miden, through Agglayer) is out and not held (owner, 27 October 2026: if Ethereum does not verify it, it is not
-  important enough to include). Live designs are solid pills;
+  Settling on Ethereum mainnet means Ethereum mainnet verifies the design's state, or verifies a proof that bounds the
+  design's bridge to it (owner, 25 November 2026: widened so that Miden, a non-EVM chain live with real assets and
+  bridged to Ethereum mainnet through Agglayer, whose proof caps what the bridge can lose, is in; the rule of
+  27 October 2026 had left it out). Such a design is read like Aztec and Tongo under Where it runs, and its notes say
+  that Ethereum mainnet checks the bridge, not the chain's transactions. Live designs are solid pills;
   designs on a public testnet only (`status: testnet`: Bermuda, Nightfall) are hollow pills. Non-EVM ledgers
   (Canton) and designs archived or never deployed (Anonymous Zether; ERC-7945, a Final standard with no deployment)
   are held, fully written, in `data/privacy/held.yaml` (not read by the build) so the decision can be revisited.
   The PSE benchmark's protocols were reviewed on 27 October 2026: Tongo (Starknet, read like Aztec) and Merces (live
   with caps on World Chain and Monad) were added; Scroll Cloak (dormant) and Payy (rollup drained and halted 24 September
-  2026) are held; Miden is excluded (above); the rest are non-EVM, prototypes, or not a privacy design on a ledger.
+  2026) are held; Miden was excluded then, is in scope since 25 November 2026 and on the map since 7 December 2026 (above; PENDING-CHANGES M109); the rest
+  are non-EVM, prototypes, or not a privacy design on a ledger, to be re-checked against the widened rule (M108).
 - **Badges** (`badges.yaml`) are designs, named, placed by what they hide from the public, `eth: true` blue. Each
   `desc` says what is hidden, from whom else, what you trust, what survives for the issuer, where it runs and its
   track record, in that order, and says what the design does well. Removed products are not drawn (Besu private
@@ -596,7 +599,7 @@ and decisions behind them.
   **Who else can see it** merges the notary and the operator's view: only the parties; a notary, with an on-chain
   notice; a notary; the operator sees everything (owner: the notary is captured once, not twice).
 - **Before the block** designs (Flashbots Protect, MEV Blocker, Shutter) have no `facts`: they are context on the
-  map, not confidential tokens, so the sidebar counts 28 designs. A badge's `status_note` explains its status in the
+  map, not confidential tokens, so the sidebar counts 31 designs. A badge's `status_note` explains its status in the
   fact sheet (Paladin: generally available software each institution deploys; no named production deployment).
 - Names: Bermuda Bay (not Bermuda); 0xbow Privacy Pools (not Privacy Pools alone); Merces (TACEO's, named in its
   description; the short label keeps the pill clear of the circle lines).

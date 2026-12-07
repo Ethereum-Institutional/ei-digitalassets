@@ -22,7 +22,7 @@ sections_collapsed: true   # items under the map fold behind their titles (owner
 legend:
 - kind: pill
   color: '#627eea'
-  text: 'Live on an EVM ledger or a Layer 2 that settles on Ethereum mainnet'
+  text: 'Live on an EVM ledger, a Layer 2 that settles on Ethereum mainnet, or a chain bridged to it by a proof Ethereum mainnet verifies'
 - kind: pill
   hollow: true
   color: '#627eea'
