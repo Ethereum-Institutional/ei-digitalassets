@@ -59,7 +59,7 @@ circles:
   family: logic
   sub: 'what: contract logic and state'
   path: Privacy on a shared ledger
-  desc: 'Private execution hides the business logic: contract terms, order books, eligibility rules and any state beyond a balance. Hiding it needs private execution: a private EVM group whose members alone hold the state, a private chain whose operator keeps the state off the public ledger and proves it correct, or an EVM privacy node run by each institution. This is what lets a repo, a fund subscription or an auction run on a shared ledger without publishing its terms.'
+  desc: 'Private execution hides the business logic: contract terms, order books, eligibility rules, a strategy''s allocation and any state beyond a balance. Most designs hide it together with the parties and amounts, in a private EVM group whose members alone hold the state, a private chain whose operator keeps the state off the public ledger and proves it correct, or an EVM privacy node run by each institution. It can also be hidden on its own, with the token and its holders public: the hidden step runs off chain and the ledger verifies a proof of it. This is what lets a repo, a fund subscription, an auction or an investment strategy run on a shared ledger without publishing its terms.'
 - id: block
   label:
   - Before the block

@@ -7,6 +7,12 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Privacy (minor):** Orion is added as the first design that hides only the logic: it encrypts a vault's target
+  allocation and per-asset holdings and leaves the token, its depositors and every request public, with a proof of
+  each epoch verified on Ethereum mainnet. It sits in Private execution alone; the note saying no design hides only the
+  logic is removed, and the Private execution definition says logic can be hidden with the parties and amounts or on
+  its own. Contributed in ei-digitalassets#43, checked against Orion's docs, code and Ethereum mainnet (7 December
+  2026). Refs Ethereum-Institutional/ei-digitalassets#44 (map change).
 - **Quantum (minor):** brought up to 7 December 2026. The roadmap shows the Ethereum Foundation's post-quantum goal
   moving from December 2029 to before the end of 2027, Hegotá being cut to what accounts need for post-quantum
   signatures (scope due 17 December 2026), and a redrawn plan-and-threat figure; the AI cryptanalysis section carries

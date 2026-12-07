@@ -5,7 +5,7 @@ Live page: https://ethereum-institutional.github.io/ei-digitalassets/privacy/
 ```
 circles.yaml   the three circles (Confidential tokens, Anonymity, Private execution), the outer frame and the
                "Before the block" box, with definitions
-layout.yaml    geometry only (canvas, circles, the note in the empty logic-only region)
+layout.yaml    geometry only (canvas, circles)
 badges.yaml    one badge per design: the circle it sits in, x and y inside the right overlap, status (mainnet or
                testnet), since (first live date), desc, sources, and facts (one entry per facet)
 held.yaml      designs held for future review (not EVM and not Ethereum-settled, archived, or not available today);

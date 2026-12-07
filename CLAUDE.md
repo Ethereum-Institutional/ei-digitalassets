@@ -520,7 +520,9 @@ and decisions behind them.
   balances, asset type counts here; left, read first, heavier line `sw`), **Anonymity** (who: counterparties) and
   **Private execution** (what: contract logic and state, smaller and below), inside "Privacy on a shared ledger", plus a **Before the block** box under the
   Venn for designs that hide only timing and intent until inclusion (private RPC, order flow auctions, encrypted
-  mempools): it is not the page's focus. No design hides logic alone; a note in the empty region says so. The
+  mempools): it is not the page's focus. Orion alone hides only the logic (a vault's allocation encrypted, the token
+  and its holders public; owner, 7 December 2026, public issue ei-digitalassets#44), so the logic-only region holds one
+  badge and carries no note. The
   narrative sits under the map in `sections` (the map template's `__SECTIONS__` slot, sources collapsed). The
   canvas is smaller than the other maps and `pill_scale: 1.3` enlarges the pills, so the designs read larger than
   the circles; keep labels and pills clear of every circle line. The intro's claim is that privacy on Ethereum is
@@ -599,7 +601,7 @@ and decisions behind them.
   **Who else can see it** merges the notary and the operator's view: only the parties; a notary, with an on-chain
   notice; a notary; the operator sees everything (owner: the notary is captured once, not twice).
 - **Before the block** designs (Flashbots Protect, MEV Blocker, Shutter) have no `facts`: they are context on the
-  map, not confidential tokens, so the sidebar counts 31 designs. A badge's `status_note` explains its status in the
+  map, not confidential tokens, so the sidebar counts 32 designs. A badge's `status_note` explains its status in the
   fact sheet (Paladin: generally available software each institution deploys; no named production deployment).
 - Names: Bermuda Bay (not Bermuda); 0xbow Privacy Pools (not Privacy Pools alone); Merces (TACEO's, named in its
   description; the short label keeps the pill clear of the circle lines).

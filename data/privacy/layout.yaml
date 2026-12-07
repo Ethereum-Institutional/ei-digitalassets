@@ -63,10 +63,4 @@ circles:
     fs: 17
     fw: 700
     suby: 843
-annotations:
-- kind: connector         # explains the empty logic-only region of "What"
-  path: M0 0
-  labels:
-  - { x: 450, y: 645, text: 'No design here hides only the logic:', anchor: middle, size: 11, color: '#4f6872' }
-  - { x: 450, y: 661, text: 'running it privately hides', anchor: middle, size: 11, color: '#4f6872' }
-  - { x: 450, y: 677, text: 'the parties and amounts too', anchor: middle, size: 11, color: '#4f6872' }
+annotations: []
