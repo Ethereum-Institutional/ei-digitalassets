@@ -7,6 +7,9 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Privacy (patch):** the institutional wish list now requires post-quantum protection (post-quantum cryptography or
+  only salted hashes or roots on chain) beside permissioned privacy and compliance checks: a design with nothing
+  post-quantum, such as Orion, is no longer highlighted or ranked under it (public issue ei-digitalassets#45).
 - **Identity (patch):** T-REX (ERC-3643) brought up to T-REX v5 and ONCHAINID v3, released 26 November 2026 and audited by
   OpenZeppelin: agent powers split into separate roles on OpenZeppelin's AccessManager, a role holder still acting alone
   unless the issuer sets an execution delay; ONCHAINID as an ERC-7579 smart account with ECDSA, RSA and passkey signers,

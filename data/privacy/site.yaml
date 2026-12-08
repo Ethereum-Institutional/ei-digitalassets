@@ -42,7 +42,9 @@ facet_presets:
 - id: wishlist
   label: The institutional wish list
   text: 'Permissioned privacy institutions can use: verified participants, compliance checks, a notary, issuer controls, any EVM ledger, open code, and operators you run yourself, with no fee beyond gas or a commercial license, in production or a public pilot. No permissioned design yet has five years live, native ERC-3643 or ERC-7943 support, a notary whose decryptions leave an on-chain notice, or full post-quantum cryptography.'
-  require: [permission, checks]     # must-haves: a design must at least partly meet these to be ranked
+  # must-haves: a design must at least partly meet these to be ranked. Post-quantum joined them (owner, 2026-12-08:
+  # a design with no post-quantum protection and something to decrypt later is not durable privacy and fails the test)
+  require: [permission, checks, pq]
   picks:
     permission: [permissioned]
     association: ['no']

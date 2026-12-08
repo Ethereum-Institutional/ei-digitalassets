@@ -571,8 +571,10 @@ and decisions behind them.
   public record to decrypt later, though signatures and the channels carrying the private data stay classical;
   Paladin Noto and Pente, ZKsync Prividium and Rayls read it, and the wish list accepts either. A facet with nothing
   picked never filters. A preset (the institutional wish list) applies a set of picks and stays active while the
-  reader edits them: it filters only by its `require` must-haves (the wish list requires permissioned privacy and compliance checks, so a
-  fully permissionless design never ranks), keeps every design that meets them highlighted (solid with every choice,
+  reader edits them: it filters only by its `require` must-haves (the wish list requires permissioned privacy, compliance checks and post-quantum, read as
+  post-quantum cryptography or only salted hashes or roots on chain, so a fully permissionless design never ranks, nor one
+  that leaves data on the public record a quantum computer could open later; owner, 8 December 2026, public issue ei-digitalassets#45: that is not durable
+  privacy), keeps every design that meets them highlighted (solid with every choice,
   dashed otherwise) and ranks them in the panel by choices met, a partial counting half; removing a choice re-ranks
   but never hides a design. Every value has a chip, muted when no design has it, so a preset never picks something
   the reader cannot see. Institutional use reads in production, a public pilot (named institutions, published results) or
