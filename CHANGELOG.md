@@ -7,6 +7,11 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Identity (patch):** T-REX (ERC-3643) brought up to T-REX v5 and ONCHAINID v3, released 26 November 2026 and audited by
+  OpenZeppelin: agent powers split into separate roles on OpenZeppelin's AccessManager, a role holder still acting alone
+  unless the issuer sets an execution delay; ONCHAINID as an ERC-7579 smart account with ECDSA, RSA and passkey signers,
+  identity types including AI agents, and claims with validity windows. EAS attestations can now serve as ERC-3643 claims
+  (EAS), and ONCHAINID v3 registers AI agents as an identity type (Know Your Agent).
 - **Taxonomy (patch):** the Hong Kong HKMA lens brought up to 7 December 2026. Licensed stablecoins: HKDAP is in a
   beta rollout on Ethereum mainnet, and HSBC RedCoin is in HSBC's banking app as well as PayMe, on a permissioned
   network HSBC runs with Ethereum technology. Fixed income: the CMU Digital Asset Platform launched on 25 November
