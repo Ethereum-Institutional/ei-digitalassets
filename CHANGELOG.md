@@ -7,6 +7,9 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Privacy (patch):** Paladin Zeto's post-quantum reading corrected from "No" to "Only salted hashes or roots on chain"
+  and "No", by variant: its plain, KYC and Qurrency variants keep only hashes on chain, while its encrypting variants post
+  elliptic-curve ciphertexts. Zeto meets the institutional wish list's must-haves again (ranked, dashed).
 - **Privacy (patch):** the institutional wish list now requires post-quantum protection (post-quantum cryptography or
   only salted hashes or roots on chain) beside permissioned privacy and compliance checks: a design with nothing
   post-quantum, such as Orion, is no longer highlighted or ranked under it (public issue ei-digitalassets#45).
