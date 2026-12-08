@@ -7,6 +7,11 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Taxonomy (patch):** the Hong Kong HKMA lens brought up to 7 December 2026. Licensed stablecoins: HKDAP is in a
+  beta rollout on Ethereum mainnet, and HSBC RedCoin is in HSBC's banking app as well as PayMe, on a permissioned
+  network HSBC runs with Ethereum technology. Fixed income: the CMU Digital Asset Platform launched on 25 November
+  2026, and the tokenized Exchange Fund Bill trial trades on it settled in RTGS funds and e-HKD. Retail e-HKD: the
+  HKMA states its preparation is complete, with no decision to issue.
 - **Privacy (minor):** Orion is added as the first design that hides only the logic: it encrypts a vault's target
   allocation and per-asset holdings and leaves the token, its depositors and every request public, with a proof of
   each epoch verified on Ethereum mainnet. It sits in Private execution alone; the note saying no design hides only the
