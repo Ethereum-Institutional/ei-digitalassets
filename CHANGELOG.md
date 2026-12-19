@@ -7,6 +7,9 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Editing guide (docs):** the manual mirror command in `README.md` now includes the node_modules and dist excludes and
+  the public-trim step, as the mirror workflow runs it.
+
 - **Identity and Scenarios (patch):** corrections from ei-digitalassets#46, checked against the spec text. ERC-7943
   standardizes canSend, canReceive and canTransfer without prescribing the identity model; freezes are always on the ledger
   (the Frozen event is mandatory) while eligibility changes have no standard event; a Status row names its implementations.
