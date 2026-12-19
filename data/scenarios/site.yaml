@@ -99,7 +99,7 @@ scenarios:
       fund
     icon: dvp
     short: DvP
-    map: { x: 400, y: 132 }
+    map: { x: 400, y: 144 }
     path: scenarios/dvp-deposit-token-tmmf
     text: A buyer pays with a bank deposit token and receives fund units in one
       transaction; either both legs settle or neither does.
@@ -108,7 +108,7 @@ scenarios:
   - title: Event contract on a central bank rate decision
     icon: event
     short: Event contract
-    map: { x: 400, y: 188 }
+    map: { x: 400, y: 196 }
     path: scenarios/event-contract-rate-decision
     text: A treasurer hedges a rate rise with fully funded units that pay one unit
       of cash if the central bank raises its rate; the trade is cash against
@@ -174,7 +174,7 @@ scenarios:
     icon: subscribe
     short: Fund dealing
     path: scenarios/fund-dealing-tokenized
-    map: { x: 400, y: 104 }
+    map: { x: 400, y: 118 }
     text: Primary-market dealing in tokenized funds against a cash leg, at the
       struck price or continuously.
     moves: [ cash, asset ]
@@ -183,11 +183,21 @@ scenarios:
     icon: corporate
     short: Corporate actions
     path: scenarios/corporate-actions-tokenized
-    map: { x: 400, y: 160 }
+    map: { x: 400, y: 170 }
     text: Dividends, coupons and reinvestments paid in units or in tokenized
       currency, on the same ledger as the asset.
     moves: [ cash, asset ]
     roles: [ fmi, asset_manager, bank, custodian ]
+  - title: Structured notes
+    icon: note
+    short: Structured notes
+    path: scenarios/structured-note-autocallable
+    map: { x: 400, y: 92 }
+    text: A bank's note whose coupons and redemption follow an index, its terms on
+      the ledger and each fixing signed by the calculation agent, bought and
+      paid in tokenized currency.
+    moves: [ cash, asset ]
+    roles: [ bank, asset_manager, fmi, custodian ]
   - title: Stake ETH
     icon: stake
     short: Staking

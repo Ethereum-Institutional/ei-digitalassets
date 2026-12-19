@@ -7,6 +7,22 @@ and lens treatments may change in any release.
 
 ## [Unreleased]
 
+- **Identity and Scenarios (patch):** corrections from ei-digitalassets#46, checked against the spec text. ERC-7943
+  standardizes canSend, canReceive and canTransfer without prescribing the identity model; freezes are always on the ledger
+  (the Frozen event is mandatory) while eligibility changes have no standard event; a Status row names its implementations.
+  An ERC-8226 mandate is keyed by agent, principal and target, with one limit per asset and direction, checked at the token,
+  the principal's account or a standalone executor, and adds to the token's allowance. Re-checking eligibility on every
+  transfer does not narrow the gap before a freeze; private submission does. ERC-7943 is named beside ERC-3643 for the asset
+  token in the DvP and fund dealing scenarios, from onboarding to settlement. In eight scenarios CMTAT is named as a framework that
+  implements ERC-7943 and ERC-3643's token functions without the identity registry, not as an alternative, and ERC-1400
+  is no longer said to be in production. Privacy: the Zama badge names CMTAT Confidential, a security token built on its
+  design.
+- **Scenarios (minor):** a new scenario, Structured notes: an autocallable structured note on an index, its terms on the ledger,
+  each observation signed by the calculation agent (EIP-712) and accepted only when the terms contract computes the same
+  outcome, holders of record with transfers stopped on a date that could redeem, coupons and the redemption paid in
+  tokenized currency, placement and redemption as atomic bands; ERC-7943 for the note with ERC-3643 as the alternative;
+  BOCI (2023) and DBS (2025) on Ethereum mainnet from the Networks map. A new pictogram (`note`) and a tile at the top of
+  the Cash and Asset lens; the four tiles below it re-spaced to fit.
 - **Privacy (patch):** Paladin Zeto's post-quantum reading corrected from "No" to "Only salted hashes or roots on chain"
   and "No", by variant: its plain, KYC and Qurrency variants keep only hashes on chain, while its encrypting variants post
   elliptic-curve ciphertexts. Zeto meets the institutional wish list's must-haves again (ranked, dashed).

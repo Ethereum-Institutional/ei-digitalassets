@@ -26,6 +26,7 @@ const PAGES = [
   { dir: 'data/scenarios/fund-dealing-tokenized', out: 'scenarios/fund-dealing-tokenized' },
   { dir: 'data/scenarios/corporate-actions-tokenized', out: 'scenarios/corporate-actions-tokenized' },
   { dir: 'data/scenarios/stake-eth', out: 'scenarios/stake-eth' },
+  { dir: 'data/scenarios/structured-note-autocallable', out: 'scenarios/structured-note-autocallable' },
   { dir: 'data/architecture', out: 'architecture' },         // Architecture: components of a digital asset team
   { dir: 'data/adoption', out: 'adoption' },                 // Adoption: eleven decentralization dials (was /decentralization/)
   { dir: 'data/privacy', out: 'privacy' },
@@ -315,6 +316,9 @@ const GLYPHS = {
   collateral: () => `<path d="M48 6L70 14V28C70 40 60 48 48 52C36 48 26 40 26 28V14Z" fill="#f8f6f2" stroke="#14130f" stroke-width="2" stroke-linejoin="round"/>` + PART.disc(48, 29, 11, true),
   lending: () => PART.disc(22, 28, 14, true) + PART.arrow(40, 22, 70, 22) + PART.arrow(70, 34, 40, 34, true) + `<rect x="74" y="16" width="18" height="24" rx="4" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/>`,
   subscribe: () => PART.disc(20, 28, 13) + PART.arrow(36, 28, 52, 28) + `<rect x="56" y="12" width="34" height="32" rx="5" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><path d="M63 20H83M63 28H83M63 36H77" stroke="#14130f" stroke-width="2" stroke-linecap="round"/>`,
+  // structured note (owner, 13 December 2026): cash in, a term sheet with a payoff that is flat above a dashed barrier
+  // and falls below it
+  note: () => PART.disc(20, 28, 13) + PART.arrow(36, 28, 52, 28) + `<rect x="56" y="10" width="34" height="36" rx="5" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><path d="M60 30H86" stroke="#14130f" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M62 40L70 30L72 20H84" fill="none" stroke="#14130f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`,
   corporate: () => `<rect x="30" y="8" width="36" height="22" rx="4" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><path d="M38 15H58M38 22H52" stroke="#14130f" stroke-width="2" stroke-linecap="round"/>` + PART.arrow(40, 32, 26, 46) + PART.arrow(48, 32, 48, 46) + PART.arrow(56, 32, 70, 46),
   // landing-page tiles
   web3: () => `<circle cx="48" cy="30" r="24" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><circle cx="48" cy="33" r="16" fill="#f8f6f2" stroke="#14130f" stroke-width="2"/><circle cx="48" cy="36" r="8" fill="#14130f"/>`,
